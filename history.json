@@ -55,5 +55,27 @@
     "remaining_themes": null,
     "next": [],
     "note": "2026-12-12 実行記録と商品ページで確認して手動で登録"
+  },
+  {
+    "date_jst": "2026-12-13",
+    "updated_at_jst": "2026-12-13 00:05",
+    "ok": true,
+    "title": "有線イヤホンのへび",
+    "urls": [
+      "https://suzuri.jp/yamata26555/21683177/t-shirt/s/white",
+      "https://suzuri.jp/yamata26555/21683177/sticker/m/white"
+    ],
+    "published": true,
+    "results": {
+      "generate": "success",
+      "upload": "success",
+      "analyst": "success"
+    },
+    "remaining_themes": 31,
+    "next": [
+      "シール帳の番人",
+      "おもち待機だるま",
+      "コーヒーで生きてるうさぎ"
+    ]
   }
 ]
