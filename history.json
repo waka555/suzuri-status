@@ -1,1 +1,59 @@
-[]
+[
+  {
+    "date_jst": "2026-12-10",
+    "updated_at_jst": "2026-12-10 18:57",
+    "ok": true,
+    "title": "ゆず風呂待ちのカピバラ",
+    "urls": [
+      "https://suzuri.jp/yamata26555/21651391/t-shirt/s/white",
+      "https://suzuri.jp/yamata26555/21651391/sticker/m/white"
+    ],
+    "published": true,
+    "results": {
+      "generate": "success",
+      "upload": "success",
+      "analyst": "success"
+    },
+    "remaining_themes": null,
+    "next": [],
+    "note": "2026-12-12 実行記録と商品ページで確認して手動で登録"
+  },
+  {
+    "date_jst": "2026-12-11",
+    "updated_at_jst": "2026-12-11 03:55",
+    "ok": true,
+    "title": "大掃除を見守るふくろう",
+    "urls": [
+      "https://suzuri.jp/yamata26555/21656451/t-shirt/s/white",
+      "https://suzuri.jp/yamata26555/21656451/sticker/m/white"
+    ],
+    "published": true,
+    "results": {
+      "generate": "success",
+      "upload": "success",
+      "analyst": "success"
+    },
+    "remaining_themes": null,
+    "next": [],
+    "note": "2026-12-12 実行記録と商品ページで確認して手動で登録"
+  },
+  {
+    "date_jst": "2026-12-12",
+    "updated_at_jst": "2026-12-12 00:46",
+    "ok": true,
+    "title": "ホカンス中のやどかり",
+    "urls": [
+      "https://suzuri.jp/yamata26555/21670139/t-shirt/s/white",
+      "https://suzuri.jp/yamata26555/21670139/sticker/m/white"
+    ],
+    "published": true,
+    "results": {
+      "generate": "success",
+      "upload": "success",
+      "analyst": "success"
+    },
+    "remaining_themes": null,
+    "next": [],
+    "note": "2026-12-12 実行記録と商品ページで確認して手動で登録"
+  }
+]
