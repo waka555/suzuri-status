@@ -77,5 +77,27 @@
       "おもち待機だるま",
       "コーヒーで生きてるうさぎ"
     ]
+  },
+  {
+    "date_jst": "2026-12-14",
+    "updated_at_jst": "2026-12-14 03:27",
+    "ok": true,
+    "title": "シール帳の番人",
+    "urls": [
+      "https://suzuri.jp/yamata26555/21695168/t-shirt/s/white",
+      "https://suzuri.jp/yamata26555/21695168/sticker/m/white"
+    ],
+    "published": true,
+    "results": {
+      "generate": "success",
+      "upload": "success",
+      "analyst": "success"
+    },
+    "remaining_themes": 30,
+    "next": [
+      "おもち待機だるま",
+      "コーヒーで生きてるうさぎ",
+      "定時ダッシュするねこ"
+    ]
   }
 ]
