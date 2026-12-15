@@ -121,5 +121,27 @@
       "こたつ管理ねずみ",
       "除夜の鐘スルー犬"
     ]
+  },
+  {
+    "date_jst": "2026-12-16",
+    "updated_at_jst": "2026-12-16 00:43",
+    "ok": true,
+    "title": "年賀状まだ白紙",
+    "urls": [
+      "https://suzuri.jp/yamata26555/21725455/t-shirt/s/white",
+      "https://suzuri.jp/yamata26555/21725455/sticker/m/white"
+    ],
+    "published": true,
+    "results": {
+      "generate": "success",
+      "upload": "success",
+      "analyst": "success"
+    },
+    "remaining_themes": 35,
+    "next": [
+      "こたつ管理ねずみ",
+      "除夜の鐘スルー犬",
+      "福袋の中のため息"
+    ]
   }
 ]
