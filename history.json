@@ -143,5 +143,27 @@
       "除夜の鐘スルー犬",
       "福袋の中のため息"
     ]
+  },
+  {
+    "date_jst": "2026-12-17",
+    "updated_at_jst": "2026-12-17 10:55",
+    "ok": true,
+    "title": "こたつ管理ねずみ",
+    "urls": [
+      "https://suzuri.jp/yamata26555/21748184/t-shirt/s/white",
+      "https://suzuri.jp/yamata26555/21748184/sticker/m/white"
+    ],
+    "published": true,
+    "results": {
+      "generate": "success",
+      "upload": "success",
+      "analyst": "success"
+    },
+    "remaining_themes": 34,
+    "next": [
+      "除夜の鐘スルー犬",
+      "福袋の中のため息",
+      "初日の出を寝坊"
+    ]
   }
 ]
