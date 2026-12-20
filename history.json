@@ -209,5 +209,27 @@
       "新年会は欠席",
       "おもち待機だるま"
     ]
+  },
+  {
+    "date_jst": "2026-12-20",
+    "updated_at_jst": "2026-12-20 09:00",
+    "ok": true,
+    "title": "初日の出を寝坊",
+    "urls": [
+      "https://suzuri.jp/yamata26555/21782746/t-shirt/s/white",
+      "https://suzuri.jp/yamata26555/21782746/sticker/m/white"
+    ],
+    "published": true,
+    "results": {
+      "generate": "success",
+      "upload": "success",
+      "analyst": "success"
+    },
+    "remaining_themes": 31,
+    "next": [
+      "新年会は欠席",
+      "おもち待機だるま",
+      "コーヒーで生きてるうさぎ"
+    ]
   }
 ]
