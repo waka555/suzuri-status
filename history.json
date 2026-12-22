@@ -253,5 +253,27 @@
       "羊雲の休業日",
       "初売り見るだけ財布"
     ]
+  },
+  {
+    "date_jst": "2026-12-22",
+    "updated_at_jst": "2026-12-22 11:52",
+    "ok": true,
+    "title": "仕事納めるカニ",
+    "urls": [
+      "https://suzuri.jp/yamata26555/21828092/t-shirt/s/white",
+      "https://suzuri.jp/yamata26555/21828092/sticker/m/white"
+    ],
+    "published": true,
+    "results": {
+      "generate": "success",
+      "upload": "success",
+      "analyst": "success"
+    },
+    "remaining_themes": 36,
+    "next": [
+      "羊雲の休業日",
+      "初売り見るだけ財布",
+      "三が日ぷかぷか羊"
+    ]
   }
 ]
