@@ -275,5 +275,27 @@
       "初売り見るだけ財布",
       "三が日ぷかぷか羊"
     ]
+  },
+  {
+    "date_jst": "2026-12-23",
+    "updated_at_jst": "2026-12-23 10:44",
+    "ok": true,
+    "title": "羊雲の休業日",
+    "urls": [
+      "https://suzuri.jp/yamata26555/21851473/t-shirt/s/white",
+      "https://suzuri.jp/yamata26555/21851473/sticker/m/white"
+    ],
+    "published": true,
+    "results": {
+      "generate": "success",
+      "upload": "success",
+      "analyst": "success"
+    },
+    "remaining_themes": 35,
+    "next": [
+      "初売り見るだけ財布",
+      "三が日ぷかぷか羊",
+      "七草がゆ作戦会議"
+    ]
   }
 ]
