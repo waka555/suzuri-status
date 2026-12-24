@@ -297,5 +297,27 @@
       "三が日ぷかぷか羊",
       "七草がゆ作戦会議"
     ]
+  },
+  {
+    "date_jst": "2026-12-24",
+    "updated_at_jst": "2026-12-24 10:54",
+    "ok": true,
+    "title": "初売り見るだけ財布",
+    "urls": [
+      "https://suzuri.jp/yamata26555/21866875/t-shirt/s/white",
+      "https://suzuri.jp/yamata26555/21866875/sticker/m/white"
+    ],
+    "published": true,
+    "results": {
+      "generate": "success",
+      "upload": "success",
+      "analyst": "success"
+    },
+    "remaining_themes": 34,
+    "next": [
+      "三が日ぷかぷか羊",
+      "七草がゆ作戦会議",
+      "寒波に負けるラッコ"
+    ]
   }
 ]
