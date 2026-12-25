@@ -319,5 +319,27 @@
       "七草がゆ作戦会議",
       "寒波に負けるラッコ"
     ]
+  },
+  {
+    "date_jst": "2026-12-25",
+    "updated_at_jst": "2026-12-25 10:47",
+    "ok": true,
+    "title": "三が日ぷかぷか羊",
+    "urls": [
+      "https://suzuri.jp/yamata26555/21882153/t-shirt/s/white",
+      "https://suzuri.jp/yamata26555/21882153/sticker/m/white"
+    ],
+    "published": true,
+    "results": {
+      "generate": "success",
+      "upload": "success",
+      "analyst": "success"
+    },
+    "remaining_themes": 33,
+    "next": [
+      "七草がゆ作戦会議",
+      "寒波に負けるラッコ",
+      "新年会は欠席"
+    ]
   }
 ]
