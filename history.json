@@ -341,5 +341,27 @@
       "寒波に負けるラッコ",
       "新年会は欠席"
     ]
+  },
+  {
+    "date_jst": "2026-12-26",
+    "updated_at_jst": "2026-12-26 10:45",
+    "ok": true,
+    "title": "七草がゆ作戦会議",
+    "urls": [
+      "https://suzuri.jp/yamata26555/21905626/t-shirt/s/white",
+      "https://suzuri.jp/yamata26555/21905626/sticker/m/white"
+    ],
+    "published": true,
+    "results": {
+      "generate": "success",
+      "upload": "success",
+      "analyst": "success"
+    },
+    "remaining_themes": 32,
+    "next": [
+      "寒波に負けるラッコ",
+      "新年会は欠席",
+      "おもち待機だるま"
+    ]
   }
 ]

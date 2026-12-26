@@ -1,11 +1,11 @@
 {
-  "date_jst": "2026-12-25",
-  "updated_at_jst": "2026-12-25 10:47",
+  "date_jst": "2026-12-26",
+  "updated_at_jst": "2026-12-26 10:45",
   "ok": true,
-  "title": "三が日ぷかぷか羊",
+  "title": "七草がゆ作戦会議",
   "urls": [
-    "https://suzuri.jp/yamata26555/21882153/t-shirt/s/white",
-    "https://suzuri.jp/yamata26555/21882153/sticker/m/white"
+    "https://suzuri.jp/yamata26555/21905626/t-shirt/s/white",
+    "https://suzuri.jp/yamata26555/21905626/sticker/m/white"
   ],
   "published": true,
   "results": {
@@ -13,10 +13,10 @@
     "upload": "success",
     "analyst": "success"
   },
-  "remaining_themes": 33,
+  "remaining_themes": 32,
   "next": [
-    "七草がゆ作戦会議",
     "寒波に負けるラッコ",
-    "新年会は欠席"
+    "新年会は欠席",
+    "おもち待機だるま"
   ]
 }
