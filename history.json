@@ -363,5 +363,27 @@
       "新年会は欠席",
       "おもち待機だるま"
     ]
+  },
+  {
+    "date_jst": "2026-12-27",
+    "updated_at_jst": "2026-12-27 10:02",
+    "ok": true,
+    "title": "寒波に負けるラッコ",
+    "urls": [
+      "https://suzuri.jp/yamata26555/21930104/t-shirt/s/white",
+      "https://suzuri.jp/yamata26555/21930104/sticker/m/white"
+    ],
+    "published": true,
+    "results": {
+      "generate": "success",
+      "upload": "success",
+      "analyst": "success"
+    },
+    "remaining_themes": 31,
+    "next": [
+      "新年会は欠席",
+      "おもち待機だるま",
+      "コーヒーで生きてるうさぎ"
+    ]
   }
 ]
