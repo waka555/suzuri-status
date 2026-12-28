@@ -385,5 +385,27 @@
       "おもち待機だるま",
       "コーヒーで生きてるうさぎ"
     ]
+  },
+  {
+    "date_jst": "2026-12-28",
+    "updated_at_jst": "2026-12-28 10:42",
+    "ok": true,
+    "title": "松の内を知らない鹿",
+    "urls": [
+      "https://suzuri.jp/yamata26555/21956946/t-shirt/s/white",
+      "https://suzuri.jp/yamata26555/21956946/sticker/m/white"
+    ],
+    "published": true,
+    "results": {
+      "generate": "success",
+      "upload": "success",
+      "analyst": "success"
+    },
+    "remaining_themes": 37,
+    "next": [
+      "書き初め逃亡タコ",
+      "鏡開き待ちカワウソ",
+      "晴れ着に固まる馬"
+    ]
   }
 ]
