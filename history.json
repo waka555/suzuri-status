@@ -407,5 +407,27 @@
       "鏡開き待ちカワウソ",
       "晴れ着に固まる馬"
     ]
+  },
+  {
+    "date_jst": "2026-12-29",
+    "updated_at_jst": "2026-12-29 13:00",
+    "ok": true,
+    "title": "書き初め逃亡タコ",
+    "urls": [
+      "https://suzuri.jp/yamata26555/22011555/t-shirt/s/white",
+      "https://suzuri.jp/yamata26555/22011555/sticker/m/white"
+    ],
+    "published": true,
+    "results": {
+      "generate": "success",
+      "upload": "success",
+      "analyst": "success"
+    },
+    "remaining_themes": 36,
+    "next": [
+      "鏡開き待ちカワウソ",
+      "晴れ着に固まる馬",
+      "シール初めの儀"
+    ]
   }
 ]
