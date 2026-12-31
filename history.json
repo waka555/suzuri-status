@@ -451,5 +451,27 @@
       "シール初めの儀",
       "手帳だけやる気"
     ]
+  },
+  {
+    "date_jst": "2026-12-31",
+    "updated_at_jst": "2026-12-31 10:56",
+    "ok": true,
+    "title": "晴れ着に固まる馬",
+    "urls": [
+      "https://suzuri.jp/yamata26555/22092166/t-shirt/s/white",
+      "https://suzuri.jp/yamata26555/22092166/sticker/m/white"
+    ],
+    "published": true,
+    "results": {
+      "generate": "success",
+      "upload": "success",
+      "analyst": "success"
+    },
+    "remaining_themes": 34,
+    "next": [
+      "シール初めの儀",
+      "手帳だけやる気",
+      "初夢つづき希望"
+    ]
   }
 ]
